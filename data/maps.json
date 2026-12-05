@@ -10597,9 +10597,17 @@
     "https://maps.rustmaps.com/291/71838ae595ad46e3ad33e5ce502864a8/wb3250_71838ae595ad46e3ad33e5ce502864a8.map",
     "https://files.facepunch.com/rust/maps/8f0bb99c17c7e1680514af6a65dc1a72c7befbc0d17d7c8cee702fed3edf35ee/proceduralmap.5000.0.291_8f0bb99c17c7e1680514af6a65dc1a72.map",
     "https://www.dropbox.com/scl/fi/y2rhc10dmg1jgsvjmmc97/4015.map?rlkey=o8q7iy3q59uuabnuf6pegvxz3&st=87t935i9&dl=1",
-    "https://zentostudios.net/maps/files/58abcbad171f44f0a78faeb637228506.map"
+    "https://zentostudios.net/maps/files/58abcbad171f44f0a78faeb637228506.map",
+    "https://files.facepunch.com/rust/maps/e6422a1d945fc739bf1953e723140dfb6b3d6b5b1f96c6fc4b6ed9bb6b57eaf9/proceduralmap.4500.1796400301370.291_e6422a1d945fc739bf1953e723140dfb.map",
+    "https://maps.rustmaps.com/291/7620ede1ea4747efb4c86f8e3d42f47a/RedditMap_3600_1053753018_11-30-2026.map",
+    "https://www.dropbox.com/scl/fi/libaudwm2ctiu9r8z6thf/4014.map?rlkey=7xd94vrn1nk1c5isljqpgu7z7&st=cqw9bpv7&dl=1",
+    "https://maps.rustmaps.com/291/29652e745a774ed0b60e2023cb1bc977/procedural_3700_I6kXsdYueE6cEYnDZeCPcw.map",
+    "https://maps.rustmaps.com/291/a4ebb9f842a54fc7b8d28aafe36ce9a1/procedural_3875_957892808_.map",
+    "https://maps.latamgs.com/1b20151b2f5e3434/3500_1b20151b2f5e3434.map",
+    "https://maps.latamgs.com/ea84323837fce38f/3500_ea84323837fce38f.map",
+    "https://maps.latamgs.com/ff0e31e7578d3fbb/3500_ff0e31e7578d3fbb.map"
   ],
-  "totalFilesDownloaded": 10630,
+  "totalFilesDownloaded": 10638,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
