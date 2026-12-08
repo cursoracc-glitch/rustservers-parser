@@ -10615,9 +10615,12 @@
     "https://maps.rustmaps.com/291/cb4b105e1c57424693491463740112c8/procedural_3600_X_Mx46AH8U-6cUpfEgqqcw.map",
     "https://maps.rustmaps.com/291/cd10904b03804d05a3d32faf8ac89376/procedural_3750_nOCjqn74OEuv3Url3coTxg.map",
     "https://maps.rustmaps.com/291/11d15978200149aea192d6222b36054c/RedditMap_3600_1468942179_11-30-2026.map",
-    "https://files.facepunch.com/rust/maps/584f6c353066d673af8ce1e80f29c2b1fb64747efdcf3bc13aa330487691544c/proceduralmap.3500.0.291_584f6c353066d673af8ce1e80f29c2b1.map"
+    "https://files.facepunch.com/rust/maps/584f6c353066d673af8ce1e80f29c2b1fb64747efdcf3bc13aa330487691544c/proceduralmap.3500.0.291_584f6c353066d673af8ce1e80f29c2b1.map",
+    "https://files.facepunch.com/rust/maps/155940d29fa9efebda92b5d99461169608dd7f3a3fe64fda5cc8f861cf5babff/proceduralmap.5000.0.291_155940d29fa9efebda92b5d994611696.map",
+    "https://maps.enardo.gg/enardo/d5f56a7fd6eea1a6/xAZEakL4r_g-gEndD_8hpL21/Enardo_10x_2250_976731175.map",
+    "https://maps.enardo.gg/enardo/b03f9d8003823a35/1TtbG3V2QxRj2QAf6Xerj751/Random_Farming_1400_1419809452.map"
   ],
-  "totalFilesDownloaded": 10648,
+  "totalFilesDownloaded": 10651,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
