@@ -10624,9 +10624,10 @@
     "https://maps.latamgs.com/f52cb9a972e7d3ca/3500_f52cb9a972e7d3ca.map",
     "https://maps.latamgs.com/208d1601b7d20bc7/3300_208d1601b7d20bc7.map",
     "https://maps.latamgs.com/6d5cd8461abe7e1f/3500_6d5cd8461abe7e1f.map",
-    "https://maps.rustmaps.com/291/0a35dce0db0b456f9fbb2c4f1bed8621/RedditMaps_4000_30307578_11-30-2026.map"
+    "https://maps.rustmaps.com/291/0a35dce0db0b456f9fbb2c4f1bed8621/RedditMaps_4000_30307578_11-30-2026.map",
+    "https://maps.rustmaps.com/291/6dd3d76c136a4e11a9397417c6833ee0/procedural_3750_WbSFEeOCY0-mODoo_lxjFA.map"
   ],
-  "totalFilesDownloaded": 10657,
+  "totalFilesDownloaded": 10658,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
