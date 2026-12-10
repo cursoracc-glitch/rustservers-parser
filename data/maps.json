@@ -10625,9 +10625,12 @@
     "https://maps.latamgs.com/208d1601b7d20bc7/3300_208d1601b7d20bc7.map",
     "https://maps.latamgs.com/6d5cd8461abe7e1f/3500_6d5cd8461abe7e1f.map",
     "https://maps.rustmaps.com/291/0a35dce0db0b456f9fbb2c4f1bed8621/RedditMaps_4000_30307578_11-30-2026.map",
-    "https://maps.rustmaps.com/291/6dd3d76c136a4e11a9397417c6833ee0/procedural_3750_WbSFEeOCY0-mODoo_lxjFA.map"
+    "https://maps.rustmaps.com/291/6dd3d76c136a4e11a9397417c6833ee0/procedural_3750_WbSFEeOCY0-mODoo_lxjFA.map",
+    "https://maps.rustmaps.com/290/44090f3da01247ddb3033370b9f92ded/Rustafied_4000_thLoDrodS0CTq8BSihldpA.map",
+    "https://maps.rustmaps.com/291/1304db5f2f7c4e9a91cc469ac638f4ac/wb3250_1304db5f2f7c4e9a91cc469ac638f4ac.map",
+    "https://maps.rustmaps.com/291/b1d187b55b134faf988189617a61e377/procedural_3600_CIKV0I8ZTUqOoAMlxGtqPg.map"
   ],
-  "totalFilesDownloaded": 10658,
+  "totalFilesDownloaded": 10661,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
@@ -20813,6 +20816,11 @@
       "url": "https://maps.rustmaps.com/290/4e8995b9489e4514b6df5c0ebdfa38ac/p",
       "error": "HTTP error! status: 404",
       "timestamp": "2026-12-04T12:37:56.890Z"
+    },
+    {
+      "url": "https://cdn.rustopia.gg/Rustopia_4250_22a1ebb9faac4fe1b22d354a9c72411e_m01i3g0.map",
+      "error": "HTTP error! status: 403",
+      "timestamp": "2026-12-10T22:20:09.481Z"
     }
   ]
 }
