@@ -10644,9 +10644,10 @@
     "https://maps.rustmaps.com/291/4bfde394755a4e0ba5d9154a724b570a/RedditMap_3600_586723269_11-29-2026.map",
     "https://files.facepunch.com/rust/maps/f5dfb866d3b079cd4c79fac2d6ee010cab04531c9a593aec6ffdea006f9802a8/proceduralmap.3500.0.291_f5dfb866d3b079cd4c79fac2d6ee010c.map",
     "https://maps.enardo.gg/enardo/7e7c6c2c1c488680/tBPzq9C0SU0_UIQgOEF8PQXh/Enardo_10x_2250_608531050.map",
-    "https://maps.enardo.gg/enardo/a1c5464f1da35822/xGrtF3WZ6KtR3vas7UnN7Ul7/Random_Farming_1400_1717948152.map"
+    "https://maps.enardo.gg/enardo/a1c5464f1da35822/xGrtF3WZ6KtR3vas7UnN7Ul7/Random_Farming_1400_1717948152.map",
+    "https://files.facepunch.com/rust/maps/c8737e9bbb4807684c38feeca912ba5f1dae2c8e30faa269661945893222c079/proceduralmap.3000.1797422978122.291_c8737e9bbb4807684c38feeca912ba5f.map"
   ],
-  "totalFilesDownloaded": 10677,
+  "totalFilesDownloaded": 10678,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
@@ -20837,6 +20838,11 @@
       "url": "https://cdn.rustopia.gg/Rustopia_4250_22a1ebb9faac4fe1b22d354a9c72411e_m01i3g0.map",
       "error": "HTTP error! status: 403",
       "timestamp": "2026-12-10T22:20:09.481Z"
+    },
+    {
+      "url": "https://files.rustcinematic.com/server-files/migration-mig-001/maps/2026-12-15T13-13-36-097Z-5fed6252-Rustafied_4500_QpD8iredG0-L1H2eAE5FfA_2399393111.map",
+      "error": "Navigation timeout of 60000 ms exceeded",
+      "timestamp": "2026-12-16T17:21:13.841Z"
     }
   ]
 }
