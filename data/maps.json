@@ -10792,9 +10792,20 @@
     "https://maps.rustmaps.com/291/ea54128a21874bf48ad4be0457811484/procedural__4000_hodtcpSEaUuJB19IxomXsQ.map",
     "https://maps.rustmaps.com/291/c0d043240a8f4d44b8ff2f2aaeeb79f3/procedural__4000_SIXxs0VIfUmEJQ8vekEO6w.map",
     "https://maps.rustmaps.com/291/a26dc591b2b94e16bdae0c28d2e472f1/procedural_11-30-2026__3750_viUds89K2UaAeXbKdDAFnw.map",
-    "https://maps.rustmaps.com/291/4210ef17f9664736ad8872ba38bf0e82/procedural_12-01-2026__4263_uhs-DmPyyUGcwFz5D093rw.map"
+    "https://maps.rustmaps.com/291/4210ef17f9664736ad8872ba38bf0e82/procedural_12-01-2026__4263_uhs-DmPyyUGcwFz5D093rw.map",
+    "https://files.facepunch.com/rust/maps/155940d29fa9efebda92b5d99461169608dd7f3a3fe64fda5cc8f861cf5babff/proceduralmap.5000.1796759837399.291_155940d29fa9efebda92b5d994611696.map",
+    "https://maps.rustmaps.com/291/d1e788cf0b8641ae8660aacfda5062f1/procedural_3750_11Ft2mK9mESDamgqSWIWQA.map",
+    "https://maps.rustmaps.com/291/9113576181f840518e19af31583a1e53/procedural__4000__x0hx1mcKUWfN3b8p5LCDA.map",
+    "https://maps.rustmaps.com/291/f94ff3ba1011445bb01f85608e559235/procedural__3800_W6V5qwdZQUGUikFkor1a1Q.map",
+    "https://maps.rustmaps.com/291/9b887564029b4d55a5e565a0475d420d/px4twTiZwUOHpu2lo7LcLw/fsrust-2026-12-17-1106467863.map",
+    "https://maps.latamgs.com/2af8253a05763d84/3300_2af8253a05763d84.map",
+    "https://maps.latamgs.com/c070c537d967b0f5/3300_c070c537d967b0f5.map",
+    "https://maps.latamgs.com/c6bb6d7e7bb0560c/3500_c6bb6d7e7bb0560c.map",
+    "https://maps.latamgs.com/f630888d963b3599/3300_f630888d963b3599.map",
+    "https://maps.latamgs.com/c93aef7edc31ffc9/3500_c93aef7edc31ffc9.map",
+    "https://maps.latamgs.com/3a0e2b1eb492a197/3500_3a0e2b1eb492a197.map"
   ],
-  "totalFilesDownloaded": 10825,
+  "totalFilesDownloaded": 10836,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
@@ -20995,6 +21006,16 @@
       "url": "https://cdn2.mapstr.gg/efb7bc46/Andy_3750_1985959927_v3.map",
       "error": "net::ERR_ABORTED at https://cdn2.mapstr.gg",
       "timestamp": "2026-12-17T12:43:45.613Z"
+    },
+    {
+      "url": "https://cdn.rustopia.gg/Rustopia_4250_519b25fed8f5461aab3cd6ee85efb0d9_ebo7408.map",
+      "error": "HTTP error! status: 403",
+      "timestamp": "2026-12-17T22:10:17.485Z"
+    },
+    {
+      "url": "https://cdn.rustopia.gg/Rustopia_4400_ea8cbd8994954bf1a410da73f49ed5a7_a42g14h.map",
+      "error": "HTTP error! status: 403",
+      "timestamp": "2026-12-17T22:10:48.646Z"
     }
   ]
 }
