@@ -21214,6 +21214,11 @@
       "url": "https://cdn2.mapstr.gg/4a65ed90/MetropolisV1.1.2.map",
       "error": "net::ERR_ABORTED at https://cdn2.mapstr.gg",
       "timestamp": "2026-12-19T12:16:58.330Z"
+    },
+    {
+      "url": "https://files.rustcinematic.com/server-files/migration-mig-001/maps/2026-12-19T15-58-13-692Z-58230a88-Rustopia_4250_76990640a03348ceb26e8b857435dbe1_twx02mh_1265263648.map",
+      "error": "Navigation timeout of 60000 ms exceeded",
+      "timestamp": "2026-12-19T17:20:06.370Z"
     }
   ]
 }
