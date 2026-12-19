@@ -10971,9 +10971,12 @@
     "https://maps.rustmaps.com/291/5908929d76c74da7b08ae4f221ab66bd/wb3700_5908929d76c74da7b08ae4f221ab66bd.map",
     "https://maps.rustmaps.com/291/392ecd7fe9c24d758443afafce0b1051/wb3700_392ecd7fe9c24d758443afafce0b1051.map",
     "https://maps.rustmaps.com/291/fa258a820e7749cd8627bdfc092d8696/wb3700_fa258a820e7749cd8627bdfc092d8696.map",
-    "https://maps.rustmaps.com/291/4b88e3d6330b442b84d4185fc294e19b/wb3700_4b88e3d6330b442b84d4185fc294e19b.map"
+    "https://maps.rustmaps.com/291/4b88e3d6330b442b84d4185fc294e19b/wb3700_4b88e3d6330b442b84d4185fc294e19b.map",
+    "https://maps.rustmaps.com/291/9a2e6bef8c3f4fe292ce68d1ffe25972/wb3250_9a2e6bef8c3f4fe292ce68d1ffe25972.map",
+    "https://maps.rustmaps.com/291/858aa18cbb324b8ca7ec34f79e369414/procedural_3400_GC97CkBoNkeW6hJ480PrKg.map",
+    "https://maps.rustmaps.com/291/00171e9cc63542cf9303918bb14bcba7/procedural_3850_o4kVjAy2GEODcBj1UQXPww.map"
   ],
-  "totalFilesDownloaded": 11004,
+  "totalFilesDownloaded": 11007,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
