@@ -11044,9 +11044,10 @@
     "https://maps.rustmaps.com/291/a886dd5a9d684960be48179921e1701f/procedural_12-16-2026__3300_lfEQwAnVDUKYt4YKePjI7A.map",
     "https://maps.bestrustservers.com/files/3l6z6h5m1q5j5t2m4w.map",
     "https://files.facepunch.com/rust/maps/6c0ceb5e08f1899047b8341b9f254a01957a1d546141363a4e4324e85d2101f8/proceduralmap.3200.0.291_6c0ceb5e08f1899047b8341b9f254a01.map",
-    "https://maps.rustmaps.com/291/37c27681864f439cbd82b6df72370e05/wb3700_37c27681864f439cbd82b6df72370e05.map"
+    "https://maps.rustmaps.com/291/37c27681864f439cbd82b6df72370e05/wb3700_37c27681864f439cbd82b6df72370e05.map",
+    "https://maps.rustmaps.com/291/4a7b7303a5324b4d973034d7f6fb8eba/procedural_3750_pZT58Tsxr0GldWM1cTQ-Yw.map"
   ],
-  "totalFilesDownloaded": 11077,
+  "totalFilesDownloaded": 11078,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
@@ -21292,6 +21293,11 @@
       "url": "https://files.rustcinematic.com/server-files/migration-mig-001/maps/2026-12-19T15-58-13-692Z-58230a88-Rustopia_4250_76990640a03348ceb26e8b857435dbe1_twx02mh_1265263648.map",
       "error": "Navigation timeout of 60000 ms exceeded",
       "timestamp": "2026-12-19T17:20:06.370Z"
+    },
+    {
+      "url": "https://files.rustcinematic.com/server-files/migration-mig-001/maps/2026-12-20T14-18-45-085Z-09e956c3-MapaJUNIN.map",
+      "error": "Navigation timeout of 60000 ms exceeded",
+      "timestamp": "2026-12-20T21:47:16.263Z"
     }
   ]
 }
