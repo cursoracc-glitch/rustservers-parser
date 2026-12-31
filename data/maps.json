@@ -11253,9 +11253,11 @@
     "https://files.facepunch.com/rust/maps/1d1dff52e06b34b001d771115151697dee3f9e507a3d95e22f051ddf5a9fee37/proceduralmap.3500.1798582436375.291_1d1dff52e06b34b001d771115151697d.map",
     "https://rustyrascals.org/rust-maps/f/818045d0f0a4cfe94ec2bb2497968961/rust.map",
     "https://maps.enardo.gg/enardo/f8950565b2e1bcac/e_Nk6Bfofsh7P8GGQ182bT4d/Random_Farming_1400_938383656.map",
-    "https://maps.enardo.gg/enardo/63753b2f82c2a862/FzfclYXsqWG2xEPGEY0jyrxS/Enardo_10x_2250_1432923760.map"
+    "https://maps.enardo.gg/enardo/63753b2f82c2a862/FzfclYXsqWG2xEPGEY0jyrxS/Enardo_10x_2250_1432923760.map",
+    "https://maps.rustmaps.com/291/fd5340adc8f64fba9cab25efefb2acfa/procedural_4000_UHZEhuuAd0y22Sno6avwJg.map",
+    "https://maps.rustmaps.com/291/25f1807a48e2418d83babf90ad5d1871/procedural_3450_RoAuypMlGU28c0jmBuPncw.map"
   ],
-  "totalFilesDownloaded": 11286,
+  "totalFilesDownloaded": 11288,
   "failedUrls": [
     {
       "url": "https://cdn.rustopia.gg/Rustopia_4250_77428a838f71475794247004c4972721_vgzwnzi.map",
